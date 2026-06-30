@@ -1,0 +1,116 @@
+ORDER TO FOLLOW INSIDE collections_03
+
+Follow EXACT order.
+
+PHASE 1 — Foundation Collections
+1. ArrayListInternalExample.java
+2. LinkedListExample.java
+3. VectorExample.java
+4. StackExample.java
+5. QueueDequeExample.java
+6. PriorityQueueExample.java
+
+
+PHASE 2 — MOST IMPORTANT MAPS
+
+7. HashMapInternalExample.java
+8. ConcurrentHashMapExample.java
+9. LinkedHashMapExample.java
+10. TreeMapExample.java
+11. WeakHashMapExample.java
+12. IdentityHashMapExample.java
+
+
+PHASE 3 — SETS
+13. HashSetInternalExample.java
+14. LinkedHashSetExample.java
+15. TreeSetExample.java
+
+
+PHASE 4 — ITERATION
+16. IteratorVsListIterator.java
+17. FailFastVsFailSafe.java
+
+
+
+PHASE 5 — SORTING
+18. ComparableVsComparator.java
+19. CollectionsUtilityExample.java
+MOST IMPORTANT FILES IN ENTIRE COLLECTIONS
+
+These are CRITICAL:
+
+1. HashMapInternalExample
+2. ConcurrentHashMapExample
+3. FailFastVsFailSafe
+4. ComparableVsComparator
+5. ArrayListInternalExample
+6. HashSetInternalExample
+
+Spend MAXIMUM time here.
+
+
+
+
+1. HashMap internals
+2. ConcurrentHashMap internals
+3. fail-fast vs fail-safe
+4. ArrayList internals
+5. HashSet internals
+6. Comparable vs Comparator
+7. Why HashMap allows one null key?
+8. Why ConcurrentHashMap disallows null?
+9. Difference between ArrayList and LinkedList
+10. Difference between HashMap and Hashtable
+11. How HashSet works internally
+12. Load factor in HashMap
+13. Collision handling
+14. Treeification in Java 8
+15. Synchronization in collections
+
+
+
+
+
+
+
+| Collection    | Internal DS                  | Ordering        | Null Key    | Thread Safe | Complexity |
+| ------------- | ---------------------------- | --------------- | ----------- | ----------- | ---------- |
+| HashMap       | Array + LinkedList + RB Tree | No              | 1 Allowed   | No          | O(1)       |
+| LinkedHashMap | HashMap + Doubly Linked List | Insertion Order | 1 Allowed   | No          | O(1)       |
+| TreeMap       | Red-Black Tree               | Sorted Order    | Not Allowed | No          | O(log n)   |
+
+
+| Feature         | HashSet | LinkedHashSet   |
+| --------------- | ------- | --------------- |
+| Duplicates      | ❌ No    | ❌ No            |
+| Null            | ✅ One   | ✅ One           |
+| Insertion Order | ❌ No    | ✅ Yes           |
+| Internal DS     | HashMap | LinkedHashMap   |
+| Performance     | Faster  | Slightly Slower |
+
+
+
+
+| Feature         | HashSet | LinkedHashSet | TreeSet           |
+| --------------- | ------- | ------------- | ----------------- |
+| Duplicate       | ❌       | ❌             | ❌                 |
+| Null            | ✅ One   | ✅ One         | ❌                 |
+| Insertion Order | ❌       | ✅             | ❌                 |
+| Sorted Order    | ❌       | ❌             | ✅                 |
+| Internal DS     | HashMap | LinkedHashMap | TreeMap (RB Tree) |
+| add()           | O(1)    | O(1)          | O(log n)          |
+| contains()      | O(1)    | O(1)          | O(log n)          |
+
+
+
+| Feature         | Map            | HashMap    | Hashtable |
+| --------------- | -------------- | ---------- | --------- |
+| Type            | Interface      | Class      | Class     |
+| Thread Safe     | N/A            | ❌          | ✅         |
+| Null Key        | N/A            | ✅ One      | ❌         |
+| Null Value      | N/A            | ✅ Multiple | ❌         |
+| Order           | N/A            | No         | No        |
+| Performance     | N/A            | Fast       | Slower    |
+| Introduced      | JCF Contract   | Java 1.2   | Legacy    |
+| Preferred Today | Reference Type | ✅ Yes      | ❌ Rarely  |

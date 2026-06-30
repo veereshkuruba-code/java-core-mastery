@@ -1,0 +1,50 @@
+
+
+exceptions_06
+│
+├── helper
+│
+├── notes
+│   └── notes.md
+│
+├── interview_questions
+│   └── interview_questions.md
+│
+├── ExceptionHierarchyExample.java
+├── TryCatchFinallyExample.java
+├── ThrowVsThrowsExample.java
+├── CheckedVsUncheckedExceptionExample.java
+├── CustomExceptionExample.java
+├── ExceptionPropagationExample.java
+├── MultipleCatchExample.java
+├── TryWithResourcesExample.java
+
+
+
+
+
+
+Checked Exception
+--------------------------------
+Checked at Compile Time
+Must Handle
+Parent -> Exception
+
+Examples:
+IOException
+SQLException
+FileNotFoundException
+
+--------------------------------
+
+Unchecked Exception
+--------------------------------
+Checked at Runtime
+Handling Optional
+Parent -> RuntimeException
+
+Examples:
+NullPointerException
+ArithmeticException
+NumberFormatException
+ArrayIndexOutOfBoundsException

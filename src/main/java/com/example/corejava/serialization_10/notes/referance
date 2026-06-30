@@ -1,0 +1,18 @@
+
+
+SerializableExample          ✅ Current Topic
+
+TransientKeywordExample      ⏭ Next
+
+SerialVersionUIDExample
+
+StaticVariableSerialization
+
+InheritanceSerialization
+
+CustomSerialization
+(writeObject/readObject)
+
+ExternalizableExample
+
+SerializationInterviewNotes

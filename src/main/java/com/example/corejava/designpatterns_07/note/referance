@@ -1,0 +1,25 @@
+
+
+
+1. SingletonPatternExample
+2. FactoryPatternExample
+3. BuilderPatternExample
+4. PrototypePatternExample
+5. AdapterPatternExample
+6. StrategyPatternExample
+7. ObserverPatternExample
+8. DecoratorPatternExample
+9. DependencyInjectionPatternExample
+
+
+
+
+Singleton      ⭐⭐⭐⭐⭐
+Factory        ⭐⭐⭐⭐⭐
+Builder        ⭐⭐⭐⭐⭐
+Strategy       ⭐⭐⭐⭐⭐
+Dependency Injection ⭐⭐⭐⭐⭐
+Observer       ⭐⭐⭐⭐
+Adapter        ⭐⭐⭐⭐
+Decorator      ⭐⭐⭐
+Prototype      ⭐⭐

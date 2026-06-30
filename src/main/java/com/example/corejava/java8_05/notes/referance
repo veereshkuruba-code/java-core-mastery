@@ -1,0 +1,53 @@
+
+
+
+1. LambdaExpressionExample ✅
+2. FunctionalInterfaceExample ✅
+3. MethodReferenceExample
+4. PredicateExample
+5. FunctionExample
+6. ConsumerExample
+7. SupplierExample
+8. OptionalExample
+9. StreamAPIExample
+10. StreamIntermediateOperationsExample
+11. StreamTerminalOperationsExample
+12. CollectorsExample
+13. DateTimeAPIExample
+14. CompletableFutureJava8Example
+
+
+
+| Interface | Takes Input? | Returns Output? |
+| --------- | ------------ | --------------- |
+| Predicate | ✅ Yes        | ✅ Boolean       |
+| Function  | ✅ Yes        | ✅ Yes           |
+| Consumer  | ✅ Yes        | ❌ No            |
+| Supplier  | ❌ No         | ✅ Yes           |
+
+
+
+Predicate
+Input -> Boolean
+
+Function
+Input -> Output
+
+Consumer
+Input -> Nothing
+
+Supplier
+Nothing -> Output
+
+
+
+| Operation  | Purpose                   |
+| ---------- | ------------------------- |
+| filter()   | Select records            |
+| map()      | Transform records         |
+| flatMap()  | Flatten nested structures |
+| distinct() | Remove duplicates         |
+| sorted()   | Sort elements             |
+| limit()    | First N records           |
+| skip()     | Skip N records            |
+| peek()     | Debug stream              |

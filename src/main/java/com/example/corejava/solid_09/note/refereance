@@ -1,0 +1,40 @@
+
+
+
+SRP -> UserService vs UserRepository
+OCP -> Payment Strategies
+LSP -> Bird/Penguin problem
+ISP -> Worker Interface segregation
+DIP -> Spring Dependency Injection
+
+
+
+SRP
+=
+One Class
+One Responsibility
+
+OCP
+=
+Add New Features
+Without Changing Existing Code
+
+LSP
+=
+Child Must Honor Parent Contract
+
+ISP
+=
+Don't Force Classes To Implement
+Methods They Don't Need
+
+
+
+
+| Principle | Easy Meaning                                |
+| --------- | ------------------------------------------- |
+| SRP       | One Class → One Responsibility              |
+| OCP       | Open For Extension, Closed For Modification |
+| LSP       | Child Must Not Break Parent Contract        |
+| ISP       | Don't Force Unused Methods                  |
+| DIP       | Depend On Interfaces, Not Implementations   |

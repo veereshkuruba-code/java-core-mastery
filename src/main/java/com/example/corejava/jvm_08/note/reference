@@ -1,0 +1,52 @@
+
+
+
+
+
+jvm_08
+│
+├── JVMArchitectureExample.java
+├── ClassLoaderExample.java
+├── JVMMemoryAreasExample.java
+├── StackVsHeapExample.java
+├── GarbageCollectionExample.java
+├── JITCompilerExample.java
+├── MemoryLeakExample.java
+├── OutOfMemoryErrorExample.java
+│
+├── notes
+│   └── notes.md
+│
+└── interview_questions
+    └── interview_questions.md
+
+
+
+
+
+                        JDK
+                         |
+                         |
+                        JRE
+                         |
+                         |
+                        JVM
+                         |
+        ----------------------------------
+        |                                |
+    Class Loader                  Runtime Data Area
+                                         |
+                  ------------------------------------------
+                  |          |          |        |         |
+             Method Area    Heap      Stack     PC      Native
+                                               Register  Stack
+
+                         |
+                         |
+                  Execution Engine
+                         |
+                 ----------------
+                 |              |
+              Interpreter     JIT Compiler
+                         |
+                   Garbage Collector
